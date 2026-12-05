@@ -19,7 +19,7 @@ function DropdownHandler(dropdownId) {
 function Navigate(dropdownId, topic) {
     const chapter = (dropdownId == 1 ? "fundamentals" : dropdownId == 2 ? "intervals" : dropdownId == 3 ? "scales" : "")
     setTimeout(() => {
-        window.location.href = `/Education/read?chapter=${chapter}&topic=${topic}`
+        window.location.href = `/Education/read/?chapter=${chapter}&topic=${topic}`
     }, 1000);
 }
 //!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

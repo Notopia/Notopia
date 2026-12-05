@@ -41,7 +41,7 @@ function TimerTick() {
         alert("زمان شما به پایان رسید.")
         sessionStorage.setItem("quizAnswers", JSON.stringify(userAnswers))
         sessionStorage.setItem("quizId", quizId)
-        window.location.replace(`/Quizzes/quiz/answer-sheet?id=${quizId}`)
+        window.location.replace(`/Quizzes/quiz/answer-sheet/?id=${quizId}`)
     }
     else if (s == -1) {
         m -= 1

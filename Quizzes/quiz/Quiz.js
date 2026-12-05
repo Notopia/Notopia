@@ -113,6 +113,6 @@ submitButton.addEventListener("click", (event) => {
     if (userDecide) {
         sessionStorage.setItem("quizAnswers", JSON.stringify(answers))
         sessionStorage.setItem("quizId", quizId)
-        window.location.replace(`/Quizzes/quiz/answer-sheet?id=${quizId}`)
+        window.location.replace(`/Quizzes/quiz/answer-sheet/?id=${quizId}`)
     }
 })

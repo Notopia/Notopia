@@ -1,5 +1,5 @@
 function GoToQuizPage(id) {
-    window.location.href = `/Quizzes/quiz?id=${id}`
+    window.location.href = `/Quizzes/quiz/?id=${id}`
 }
 //!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 const selectedSectionHeader = document.querySelector(".header__sections__quizzes");
